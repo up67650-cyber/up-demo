@@ -1,10 +1,10 @@
 def first_and_last(s: str) -> str:
-    if len(s) == 0:
-         return ""
-    if len(s) == 1:
-         return s[0]*2
-    return s[0] + s[-1]
-    
+    a = len(s)
+    if a == 0:
+        return ""
+    if a == 1:
+        return s[0]*2
+    return s[0]  + s[-1]
     """
     Return a new string made of the first character of `s`
     followed by the last character of `s`.
