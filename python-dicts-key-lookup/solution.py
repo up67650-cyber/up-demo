@@ -2,12 +2,11 @@ from typing import Any
 
 
 def first_positions(words: list) -> dict:
-    result = {}
+    a = {}
     for i, word in enumerate(words):
-        if word not in result:
-            result[word] = i
-    return result
-    
+        if word not in a:
+            a[word] = i
+    return a
     """
     Return a dictionary that maps each distinct word in `words`
     to the index of its FIRST occurrence. Later occurrences must
@@ -32,7 +31,7 @@ def same_key(a: int | tuple | tuple[int, int], b: Any) -> bool:
 
 
 def distinct_key_count(keys: list) -> int:
-    d= {}
+    d = {}
     for key in keys:
         d[key] = None
     return len(d)
